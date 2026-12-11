@@ -1,0 +1,1893 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainnavbar" data-bs-offset="90">
+    <section id="header" class="fixed-top bg-white bg-opacity-95 border-bottom border-light-subtle backdrop-blur">
+        <nav id="mainNavbar" class="navbar navbar-expand-xl py-3">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand d-flex align-items-center gap-3 me-5" href="#hero">
+                    <div
+                        class="brand-icon d-flex align-items-center justify-content-center rounded-3 bg-gradient-primary text-white">
+                        <i class="fa-solid fa-cube fs-5"></i>
+                    </div>
+                    <span class="fs-4 fw-bold text-gradient-primary">Clarity</span>
+                </a>
+
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars fs-4 text-dark"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-xl-0 gap-xl-3 align-items-xl-center">
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium text-secondary-dark" href="#hero">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle fw-medium text-secondary-dark d-flex align-items-center gap-1"
+                                href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Services
+                                <i class="fa-solid fa-chevron-down small ms-1 chevron-icon"></i>
+                            </a>
+
+                            <div class="dropdown-menu mega-menu border border-light-subtle shadow-lg rounded-4 p-4 p-xl-5 mt-2"
+                                aria-labelledby="servicesDropdown">
+                                <div class="container-fluid">
+                                    <div class="row g-4">
+                                        <div class="col-12 col-md-6 col-xl-4">
+                                            <h6 class="text-primary fw-bold text-uppercase small tracking-wide mb-3">
+                                                Development
+                                            </h6>
+                                            <div class="d-flex flex-column gap-2">
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-code text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">Web Development
+                                                        </div>
+                                                        <div class="small text-muted">Custom web applications & websites
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-mobile text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">Mobile Apps</div>
+                                                        <div class="small text-muted">iOS & Android native apps</div>
+                                                    </div>
+                                                </a>
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-palette text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">UI/UX Design</div>
+                                                        <div class="small text-muted">User-centered design solutions
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12 col-md-6 col-xl-4">
+                                            <h6 class="text-primary fw-bold text-uppercase small tracking-wide mb-3">
+                                                Infrastructure & AI
+                                            </h6>
+                                            <div class="d-flex flex-column gap-2">
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-cloud text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">Cloud Solutions
+                                                        </div>
+                                                        <div class="small text-muted">Scalable cloud infrastructure
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-brain text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">AI & Machine
+                                                            Learning</div>
+                                                        <div class="small text-muted">Intelligent automation solutions
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-database text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">Data Solutions
+                                                        </div>
+                                                        <div class="small text-muted">Database & analytics platforms
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12 col-xl-4">
+                                            <h6 class="text-primary fw-bold text-uppercase small tracking-wide mb-3">
+                                                Marketing
+                                            </h6>
+                                            <div class="d-flex flex-column gap-2 mb-4">
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-chart-line text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">Digital Marketing
+                                                        </div>
+                                                        <div class="small text-muted">SEO, SEM & social media</div>
+                                                    </div>
+                                                </a>
+                                                <a href="#services"
+                                                    class="mega-item d-flex align-items-start gap-3 p-3 rounded-3 text-decoration-none">
+                                                    <div
+                                                        class="mega-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                                        <i class="fa-solid fa-bullhorn text-primary"></i>
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-semibold text-dark mega-title">Content Strategy
+                                                        </div>
+                                                        <div class="small text-muted">Engaging content creation</div>
+                                                    </div>
+                                                </a>
+                                            </div>
+
+                                            <div class="mega-cta rounded-3 p-3 border border-primary border-opacity-25">
+                                                <h6 class="fw-bold text-dark mb-1">Need help choosing?</h6>
+                                                <p class="small text-muted mb-2">
+                                                    Talk to our experts to find the perfect solution for your business.
+                                                </p>
+                                                <a href="#contact"
+                                                    class="small fw-semibold text-primary text-decoration-none">
+                                                    Contact us <i class="fa-solid fa-arrow-right ms-1"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium text-secondary-dark" href="#technology">Technology</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium text-secondary-dark" href="#testimonials">Testimonials</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium text-secondary-dark" href="#faq">FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium text-secondary-dark" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex flex-column flex-xl-row gap-2 gap-xl-3 mt-3 mt-xl-0">
+                        <button
+                            class="btn btn-link text-decoration-none fw-medium text-secondary-dark px-4 py-2 border border-xl-0 rounded-pill">
+                            Sign In
+                        </button>
+                        <a href="#contact"
+                            class="btn btn-gradient-primary text-white fw-medium px-4 py-2.5 rounded-pill shadow-sm">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <section id="hero" class="hero-section min-vh-100 d-flex align-items-center overflow-hidden py-5">
+        <div class="container px-4 px-lg-5">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6 pe-lg-5">
+                    <div
+                        class="badge-pill-soft d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mb-4">
+                        <i class="fa-solid fa-rocket"></i>
+                        <span>Transforming Digital Experiences</span>
+                    </div>
+
+                    <h1 class="display-3 fw-black lh-sm mb-4">
+                        <span class="text-gradient-hero d-block">Digital Solutions</span>
+                        <span class="text-dark d-block">That Drive</span>
+                        <span class="text-gradient-accent d-block">Growth</span>
+                    </h1>
+
+                    <p class="fs-5 text-muted lh-base mb-5 max-w-2xl">
+                        We craft innovative digital experiences that transform businesses and
+                        accelerate growth. From cutting-edge web applications to mobile
+                        solutions, we deliver technology that makes a difference.
+                    </p>
+
+                    <div class="d-flex flex-column flex-sm-row gap-3 mb-5">
+                        <a href="#contact"
+                            class="btn btn-gradient-primary btn-lg text-white fw-semibold px-5 py-3 rounded-pill hover-lift">
+                            Start Your Project
+                            <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                        <button
+                            class="btn btn-outline-secondary btn-lg fw-semibold px-5 py-3 rounded-pill btn-watches-demo">
+                            <i class="fa-solid fa-play me-2"></i>
+                            Watch Demo
+                        </button>
+                    </div>
+
+                    <div class="d-flex flex-wrap align-items-center gap-4 gap-sm-5 pt-3">
+                        <div class="text-center">
+                            <div class="fs-2 fw-bold text-primary">500+</div>
+                            <div class="text-muted small">Projects Delivered</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="fs-2 fw-bold text-primary">98%</div>
+                            <div class="text-muted small">Client Satisfaction</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="fs-2 fw-bold text-primary">24/7</div>
+                            <div class="text-muted small">Support</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-wrapper position-relative mx-auto">
+                        <div class="hero-bg-shape rounded-4"></div>
+                        <div class="position-relative bg-white rounded-4 shadow-lg p-4">
+                            <img src="images/hero-img-sGwnWbTh.png" class="img-fluid rounded-4 w-100"
+                                alt="Screens showing web, mobile and analytics work">
+                        </div>
+
+                        <div
+                            class="floating-badge-top bg-gradient-accent text-white rounded-4 d-flex align-items-center justify-content-center shadow-lg">
+                            <i class="fa-solid fa-code fs-4"></i>
+                        </div>
+
+                        <div
+                            class="floating-badge-bottom bg-gradient-primary text-white rounded-3 d-flex align-items-center justify-content-center shadow">
+                            <i class="fa-solid fa-mobile fs-5"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5">
+        <div class="container px-4 px-lg-5">
+            <div class=" text-center mb-5 pb-3">
+                <div
+                    class="badge-pill-soft d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mb-3">
+                    <i class="fa-solid fa-cogs"></i>
+                    <span>Our Services</span>
+                </div>
+                <h2 class="display-5 fw-black mb-3">
+                    <span class="text-dark">Comprehensive </span>
+                    <span class="text-gradient-primary">Digital Solutions</span>
+                </h2>
+
+                <p class="fs-5 text-muted mx-auto mb-4 max-w-2xl">
+                    From concept to deployment, we provide end-to-end digital services that transform your business and
+                    engage your customers.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100 bg-white rounded-3 border border-light-subtle p-3 p-xl-4">
+                        <div
+                            class="service-icon-box bg-gradient-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                            <i class="fa-solid fa-code text-white fs-4"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Web Development</h3>
+                        <p class=" text-muted mb-3">Custom web applications built with cutting-edge technologies.
+                            Responsive, scalable, and optimized for performance.</p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small text-muted">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>React & Next.js Development</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>Progressive Web Apps</li>
+                        </ul>
+
+                        <a href="#contact"
+                            class="service-link fw-semibold text-primary text-decoration-none d-inline-flex align-items-center">
+                            Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100 bg-white rounded-3 border border-light-subtle p-3 p-xl-4">
+                        <div
+                            class="service-icon-box bg-gradient-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                            <i class="fa-solid fa-code text-white fs-4"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Mobile Applications</h3>
+                        <p class="text-muted mb-3">Native and cross-platform mobile apps that deliver exceptional user
+                            experiences across all devices.</p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small text-muted">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>React & Next.js Development</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>Progressive Web Apps</li>
+                        </ul>
+
+                        <a href="#contact"
+                            class="service-link fw-semibold text-primary text-decoration-none d-inline-flex align-items-center">
+                            Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100 bg-white rounded-3 border border-light-subtle p-3 p-xl-4">
+                        <div
+                            class="service-icon-box bg-gradient-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                            <i class="fa-solid fa-code text-white fs-4"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Cloud Solutions</h3>
+                        <p class=" text-muted mb-3">Scalable cloud infrastructure and services that grow with your
+                            business
+                            needs and ensure maximum uptime..</p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small text-muted">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>React & Next.js Development</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>Progressive Web Apps</li>
+                        </ul>
+
+                        <a href="#contact"
+                            class="service-link fw-semibold text-primary text-decoration-none d-inline-flex align-items-center">
+                            Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100 bg-white rounded-3 border border-light-subtle p-3 p-xl-4">
+                        <div
+                            class="service-icon-box bg-gradient-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                            <i class="fa-solid fa-code text-white fs-4"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-3">AI & Machine Learning</h3>
+                        <p class=" text-muted mb-3">Intelligent solutions powered by artificial intelligence and machine
+                            learning to automate and optimize processes.</p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small text-muted">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>React & Next.js Development</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>Progressive Web Apps</li>
+                        </ul>
+
+                        <a href="#contact"
+                            class="service-link fw-semibold text-primary text-decoration-none d-inline-flex align-items-center">
+                            Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100 bg-white rounded-3 border border-light-subtle p-3 p-xl-4">
+                        <div
+                            class="service-icon-box bg-gradient-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                            <i class="fa-solid fa-code text-white fs-4"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-3">Digital Marketing</h3>
+                        <p class=" text-muted mb-3">Data-driven marketing strategies that increase brand visibility and
+                            drive
+                            customer engagement across all channels.</p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small text-muted">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>React & Next.js Development</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>Progressive Web Apps</li>
+                        </ul>
+
+                        <a href="#contact"
+                            class="service-link fw-semibold text-primary text-decoration-none d-inline-flex align-items-center">
+                            Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100 bg-white rounded-3 border border-light-subtle p-3 p-xl-4">
+                        <div
+                            class="service-icon-box bg-gradient-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                            <i class="fa-solid fa-code text-white fs-4"></i>
+                        </div>
+                        <h3 class="h5 fw-bold text-dark mb-3">UI/UX Design</h3>
+                        <p class=" text-muted mb-3">User-centered design that creates intuitive, beautiful, and
+                            accessible
+                            digital experiences that users love.</p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small text-muted">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>React & Next.js Development</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i>Progressive Web Apps</li>
+                        </ul>
+
+                        <a href="#contact"
+                            class="service-link fw-semibold text-primary text-decoration-none d-inline-flex align-items-center">
+                            Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+
+
+
+    </section>
+
+    <section id="technology" class="py-5">
+        <div class="container px-4 px-lg-5">
+            <div class=" text-center mb-5 pb-3">
+                <div
+                    class="badge-pill-soft d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mb-3">
+                    <i class="fa-solid fa-cogs"></i>
+                    <span>Technology Stack</span>
+                </div>
+                <h2 class="display-5 fw-black mb-3">
+                    <span class="text-dark">Cutting-Edge </span>
+                    <span class="text-gradient-primary">Technologies</span>
+                </h2>
+
+                <p class="fs-5 text-muted mx-auto mb-4 max-w-2xl">
+                    We leverage the latest technologies and frameworks to build scalable, secure, and high-performance
+                    solutions.
+                </p>
+            </div>
+
+            <ul class="nav nav-tabs justify-content-center border-bottom mb-5 tech-nav-tabs" id="techTab"
+                role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-semibold fs-5 px-3 px-md-4 py-3" id="frontend-tab"
+                        data-bs-toggle="tab" data-bs-target="#frontend-pane" type="button" role="tab">
+                        <i class="fa-solid fa-code me-2"></i>Frontend
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold fs-5 px-3 px-md-4 py-3" id="backend-tab" data-bs-toggle="tab"
+                        data-bs-target="#backend-pane" type="button" role="tab">
+                        <i class="fa-solid fa-server me-2"></i>Backend
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold fs-5 px-3 px-md-4 py-3" id="mobile-tab" data-bs-toggle="tab"
+                        data-bs-target="#mobile-pane" type="button" role="tab">
+                        <i class="fa-solid fa-mobile me-2"></i>Mobile
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold fs-5 px-3 px-md-4 py-3" id="cloud-tab" data-bs-toggle="tab"
+                        data-bs-target="#cloud-pane" type="button" role="tab">
+                        <i class="fa-solid fa-cloud me-2"></i>Cloud & DevOps
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold fs-5 px-3 px-md-4 py-3" id="data-tab" data-bs-toggle="tab"
+                        data-bs-target="#database-pane" type="button" role="tab">
+                        <i class="fa-solid fa-database me-2"></i>Database
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="techTabContent">
+                <div class="tab-pane fade show active" id="frontend-pane" role="tabpanel">
+                    <div class="text-center mb-5">
+                        <h3 class="h3 fw-bold text-dark mb-2">Frontend Technologies</h3>
+                        <p class="text-muted fs-5">Modern frameworks and libraries for creating exceptional user
+                            interfaces</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-blue rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-react text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">React.js</h4>
+                                <p class="text-muted mb-4">Component-based library for building interactive user
+                                    interfaces with virtual
+                                    DOM</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">JSX</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Hooks</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Redux</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-gray rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-dark rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <span class="text-white fw-bold">Next</span>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Next.js</h4>
+                                <p class="text-muted mb-4">Full-stack React framework with server-side rendering and
+                                    static generation
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">SSR</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">SSG</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">API
+                                        Routes</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-green rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-success rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-vuejs text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Vue.js</h4>
+                                <p class="text-muted mb-4">Progressive framework for building user interfaces with
+                                    excellent developer
+                                    experience</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Composition
+                                        API</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Vuex</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Nuxt</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-orange rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-orange rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-angular text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Angular</h4>
+                                <p class="text-muted mb-4">Comprehensive platform for building scalable web applications
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">TypeScript</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">RxJS</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">CLI</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-cyan rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-info rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-css3-alt text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Tailwind CSS</h4>
+                                <p class="text-muted mb-4">Utility-first CSS framework for rapid UI development</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">JIT</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Components</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Responsive</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-purple rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-purple rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-bolt text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Vite</h4>
+                                <p class="text-muted mb-4">Next generation frontend tooling with lightning fast builds
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">HMR</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">ESM</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Rollup</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="backend-pane" role="tabpanel">
+                    <div class="text-center mb-5">
+                        <h3 class="h3 fw-bold text-dark mb-2">Backend Technologies</h3>
+                        <p class="text-muted fs-5">Robust server-side technologies for scalable and secure applications
+                        </p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-green rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-success rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-node-js text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Node.js</h4>
+                                <p class="text-muted mb-4">JavaScript runtime built on Chrome's V8 engine for
+                                    server-side development
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Express.js</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">NPM</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">TypeScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-blue rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-python text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Python</h4>
+                                <p class="text-muted mb-4">Versatile programming language with powerful frameworks for
+                                    web development
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Django</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">FastAPI</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Flask</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-red rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-danger rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <span class="text-white fw-bold fs-5">Go</span>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Golang</h4>
+                                <p class="text-muted mb-4">Fast, statically typed language designed for modern software
+                                    development</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Gin</span>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Goroutines</span>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Microservices</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-purple rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-purple rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-java text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Java</h4>
+                                <p class="text-muted mb-4">Enterprise-grade platform with robust frameworks for
+                                    large-scale applications
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Spring Boot</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Hibernate</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Maven</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-indigo rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-indigo rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <span class="text-white fw-bold small">.NET</span>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">.NET Core</h4>
+                                <p class="text-muted mb-4">Cross-platform framework for building modern, cloud-based
+                                    applications</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-indigo px-3 py-2">C#</span>
+                                    <span class="badge rounded-pill badge-indigo px-3 py-2">Entity Framework</span>
+                                    <span class="badge rounded-pill badge-indigo px-3 py-2">Azure</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-cyan rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-teal rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-gem text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Ruby</h4>
+                                <p class="text-muted mb-4">Dynamic language focused on simplicity and productivity</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Rails</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Sinatra</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">RubyGems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="mobile-pane" role="tabpanel">
+                    <div class="text-center mb-5">
+                        <h3 class="h3 fw-bold text-dark mb-2">Mobile Technologies</h3>
+                        <p class="text-muted fs-5">Native and cross-platform solutions for iOS and Android development
+                        </p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-blue rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-react text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">React Native</h4>
+                                <p class="text-muted mb-4">Cross-platform mobile development using React and JavaScript
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Expo</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Navigation</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Redux</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-cyan rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-info rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-mobile text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Flutter</h4>
+                                <p class="text-muted mb-4">Google's UI toolkit for building natively compiled
+                                    applications</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Dart</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Widgets</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Material</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-gray rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-dark rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-apple text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">iOS Native</h4>
+                                <p class="text-muted mb-4">Native iOS development using Swift and Xcode</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">Swift</span>
+                                    <span
+                                        class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">SwiftUI</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">Core
+                                        Data</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-green rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-success rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-android text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Android Native</h4>
+                                <p class="text-muted mb-4">Native Android development using Kotlin and Android Studio
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Kotlin</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Jetpack</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Room</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-purple rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-purple rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-code text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Xamarin</h4>
+                                <p class="text-muted mb-4">Microsoft's cross-platform solution using C# and .NET</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">C#</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Forms</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">MVVM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-orange rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-orange rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-globe text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">PWA</h4>
+                                <p class="text-muted mb-4">Progressive Web Apps with native-like mobile experiences</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">Service
+                                        Worker</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">Manifest</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">Offline</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="cloud-pane" role="tabpanel">
+                    <div class="text-center mb-5">
+                        <h3 class="h3 fw-bold text-dark mb-2">Cloud & DevOps</h3>
+                        <p class="text-muted fs-5">Modern cloud infrastructure and deployment technologies</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-orange rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-orange rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-aws text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Amazon AWS</h4>
+                                <p class="text-muted mb-4">Comprehensive cloud computing platform with extensive
+                                    services</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">EC2</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">Lambda</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">S3</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-blue rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-microsoft text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Microsoft Azure</h4>
+                                <p class="text-muted mb-4">Enterprise cloud platform with integrated development tools
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">App
+                                        Service</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Functions</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">DevOps</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-red rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-danger rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-google text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Google Cloud</h4>
+                                <p class="text-muted mb-4">Google's cloud computing platform with AI and ML capabilities
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Compute
+                                        Engine</span>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Cloud
+                                        Run</span>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">BigQuery</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-blue rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-info rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-docker text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Docker</h4>
+                                <p class="text-muted mb-4">Containerization platform for consistent application
+                                    deployment</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Containers</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Images</span>
+                                    <span
+                                        class="badge rounded-pill bg-info-subtle text-info-emphasis px-3 py-2">Compose</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-purple rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-purple rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <span class="text-white fw-bold small">K8s</span>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Kubernetes</h4>
+                                <p class="text-muted mb-4">Container orchestration system for automating deployment and
+                                    scaling</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Pods</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Services</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Helm</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-gray rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-dark rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-brands fa-jenkins text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">CI/CD Pipeline</h4>
+                                <p class="text-muted mb-4">Automated build, test, and deployment workflows</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">Jenkins</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">GitHub
+                                        Actions</span>
+                                    <span class="badge rounded-pill bg-secondary-subtle text-dark px-3 py-2">GitLab
+                                        CI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="database-pane" role="tabpanel">
+                    <div class="text-center mb-5">
+                        <h3 class="h3 fw-bold text-dark mb-2">Database Technologies</h3>
+                        <p class="text-muted fs-5">Robust data storage solutions for modern applications</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-blue rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-primary rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-database text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">PostgreSQL</h4>
+                                <p class="text-muted mb-4">Advanced open-source relational database with JSON support
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">ACID</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">JSON</span>
+                                    <span
+                                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2">Extensions</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-green rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-success rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <span class="text-white fw-bold small">Mongo</span>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">MongoDB</h4>
+                                <p class="text-muted mb-4">Flexible NoSQL document database for modern applications</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Documents</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Aggregation</span>
+                                    <span
+                                        class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">Sharding</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-red rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-danger rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-fire text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Redis</h4>
+                                <p class="text-muted mb-4">In-memory data structure store for caching and real-time
+                                    applications</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Cache</span>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Pub/Sub</span>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">Streams</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-orange rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-warning rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-database text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">MySQL</h4>
+                                <p class="text-muted mb-4">Popular open-source relational database management system</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">InnoDB</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">Replication</span>
+                                    <span
+                                        class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">Clustering</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-purple rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-purple rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-chart-line text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">Elasticsearch</h4>
+                                <p class="text-muted mb-4">Distributed search and analytics engine for complex queries
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Search</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Analytics</span>
+                                    <span class="badge rounded-pill badge-purple px-3 py-2">Kibana</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="tech-card bg-soft-indigo rounded-4 p-4 p-xl-5 h-100">
+                                <div
+                                    class="tech-icon bg-indigo rounded-4 d-flex align-items-center justify-content-center mb-4">
+                                    <i class="fa-solid fa-project-diagram text-white fs-3"></i>
+                                </div>
+                                <h4 class="h5 fw-bold text-dark mb-2">GraphQL</h4>
+                                <p class="text-muted mb-4">Query language and runtime for APIs with flexible data
+                                    fetching</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge rounded-pill badge-indigo px-3 py-2">Schema</span>
+                                    <span class="badge rounded-pill badge-indigo px-3 py-2">Resolvers</span>
+                                    <span class="badge rounded-pill badge-indigo px-3 py-2">Apollo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <section id="testimonials" class="py-5 bg-testimonial">
+        <div class="container px-4 px-lg-5">
+            <div class="text-center mb-5 pb-3">
+                <div
+                    class="badge-pill-soft d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mb-3">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Client Testimonials</span>
+                </div>
+                <h2 class="display-5 fw-black mb-3">
+                    <span class="text-dark">What Our</span>
+                    <span class="text-gradient-primary"> Clients Say</span>
+                </h2>
+                <p class="fs-5 text-muted mx-auto max-w-3xl">
+                    Don't just take our word for it. Here's what our clients have to say
+                    about working with us.
+                </p>
+            </div>
+
+            <div id="testimonialsCarousel" class="carousel slide max-w-4xl mx-auto" data-bs-ride="carousel">
+                <div class="carousel-inner p-3">
+                    <div class="carousel-item active">
+                        <div
+                            class="testimonial-card bg-white rounded-3 p-3 p-md-4 shadow-sm border border-light-subtle position-relative overflow-hidden">
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-2">
+                                    <div class="quote-box rounded-2 d-flex align-items-center justify-content-center" ;>
+                                        <i class="fa-solid fa-quote-left text-primary fs-3"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-warning small d-flex gap-1">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="small text-muted fw-medium">5.0 Rating</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="verified-badge d-inline d-flex align-items-center gap-2 px-3 py-2 rounded-pill bg-success-subtle text-success-emphasis border border-success-subtle">
+                                    <i class="fa-solid fa-circle-check text-primary small"></i>
+                                    <span class="small fw-semibold text-primary">Verified</span>
+                                </div>
+                            </div>
+
+                            <blockquote class="fs-4 text-secondary-dark lh-base mb-4">
+                                "Clarity transformed our entire digital presence. Their team's
+                                expertise and dedication resulted in a 300% increase in our
+                                online sales. Absolutely phenomenal work!"
+                            </blockquote>
+
+                            <hr class="my-4 opacity-20">
+                            <div class="d-flex align-items-center justify-content-center justify-content-md-between">
+                                <div
+                                    class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+                                    <div class="position-relative">
+                                        <img src="images/avatar-1-CwUcGkzI.jpg" alt="Ahmed Al-Farsi"
+                                            class="avatar-img rounded-circle object-fit-cover" />
+                                        <span
+                                            class="avatar-check bg-gradient-primary text-white rounded-circle d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-check"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark fs-5">Ahmed Al-Farsi</div>
+                                        <div class="text-muted">CEO, RetailMax</div>
+                                        <div class="small text-muted mt-1">
+                                            <i class="fa-brands fa-linkedin text-primary me-1"></i>Verified on LinkedIn
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-end d-none d-md-block">
+                                    <div class="fs-2 fw-bold text-gradient-primary">300%</div>
+                                    <div class="small text-muted fw-medium">Growth</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div
+                            class="testimonial-card bg-white rounded-4 p-4 p-md-5 shadow-sm border border-light-subtle position-relative overflow-hidden">
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="quote-box rounded-3 d-flex align-items-center justify-content-center">
+                                        <i class="fa-solid fa-quote-left text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-warning small d-flex gap-1">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="small text-muted fw-medium">5.0 Rating</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="verified-badge d-inline-flex align-items-center gap-2 px-3 py-1.5 rounded-pill">
+                                    <i class="fa-solid fa-circle-check text-primary small"></i>
+                                    <span class="small fw-semibold text-primary">Verified</span>
+                                </div>
+                            </div>
+
+                            <blockquote class="fs-5 text-secondary-dark lh-base mb-4">
+                                "The telemedicine platform they built for us has
+                                revolutionized how we serve our patients. The security,
+                                reliability, and user experience are all top-notch."
+                            </blockquote>
+
+                            <hr class="my-4 opacity-10" />
+
+                            <div class="d-flex align-items-center justify-content-center justify-content-md-between">
+                                <div
+                                    class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+                                    <div class="position-relative">
+                                        <img src="images/avatar-2-DvihTPKl.jpg" alt="Dr. Michael Chen"
+                                            class="avatar-img rounded-circle object-fit-cover" />
+                                        <span
+                                            class="avatar-check bg-gradient-primary text-white rounded-circle d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-check"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark fs-5">Dr. Michael Chen</div>
+                                        <div class="text-muted">Director, MedCare</div>
+                                        <div class="small text-muted mt-1">
+                                            <i class="fa-brands fa-linkedin text-primary me-1"></i>Verified on LinkedIn
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-end d-none d-md-block">
+                                    <div class="fs-2 fw-bold text-gradient-primary">100K+</div>
+                                    <div class="small text-muted fw-medium">Patients</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div
+                            class="testimonial-card bg-white rounded-4 p-4 p-md-5 shadow-sm border border-light-subtle position-relative overflow-hidden">
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="quote-box rounded-3 d-flex align-items-center justify-content-center">
+                                        <i class="fa-solid fa-quote-left text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-warning small d-flex gap-1">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="small text-muted fw-medium">5.0 Rating</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="verified-badge d-inline-flex align-items-center gap-2 px-3 py-1.5 rounded-pill">
+                                    <i class="fa-solid fa-circle-check text-primary small"></i>
+                                    <span class="small fw-semibold text-primary">Verified</span>
+                                </div>
+                            </div>
+
+                            <blockquote class="fs-5 text-secondary-dark lh-base mb-4">
+                                "Working with Clarity was a game-changer. Their mobile banking
+                                app exceeded all our expectations and has processed over $1
+                                billion in transactions."
+                            </blockquote>
+
+                            <hr class="my-4 opacity-10" />
+
+                            <div class="d-flex align-items-center justify-content-center justify-content-md-between">
+                                <div
+                                    class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+                                    <div class="position-relative">
+                                        <img src="images/avatar-3-MKRsHcFc.jpg" alt="Eslam Salah"
+                                            class="avatar-img rounded-circle object-fit-cover" />
+                                        <span
+                                            class="avatar-check bg-gradient-primary text-white rounded-circle d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-check"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark fs-5">Eslam Salah</div>
+                                        <div class="text-muted">CTO, FinanceFlow</div>
+                                        <div class="small text-muted mt-1">
+                                            <i class="fa-brands fa-linkedin text-primary me-1"></i>Verified on LinkedIn
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-end d-none d-md-block">
+                                    <div class="fs-2 fw-bold text-gradient-primary">$1B+</div>
+                                    <div class="small text-muted fw-medium">Processed</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div
+                            class="testimonial-card bg-white rounded-4 p-4 p-md-5 shadow-sm border border-light-subtle position-relative overflow-hidden">
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="quote-box rounded-3 d-flex align-items-center justify-content-center">
+                                        <i class="fa-solid fa-quote-left text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-warning small d-flex gap-1">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="small text-muted fw-medium">5.0 Rating</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="verified-badge d-inline-flex align-items-center gap-2 px-3 py-1.5 rounded-pill">
+                                    <i class="fa-solid fa-circle-check text-primary small"></i>
+                                    <span class="small fw-semibold text-primary">Verified</span>
+                                </div>
+                            </div>
+
+                            <blockquote class="fs-5 text-secondary-dark lh-base mb-4">
+                                "The AI-powered analytics dashboard they created has given us
+                                insights we never had before. Our decision-making process has
+                                become so much more data-driven and effective."
+                            </blockquote>
+
+                            <hr class="my-4 opacity-10" />
+
+                            <div class="d-flex align-items-center justify-content-center justify-content-md-between">
+                                <div
+                                    class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+                                    <div class="position-relative">
+                                        <img src="images/avatar-4-CDQD_dyw.jpg" alt="James Wilson"
+                                            class="avatar-img rounded-circle object-fit-cover" />
+                                        <span
+                                            class="avatar-check bg-gradient-primary text-white rounded-circle d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-check"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark fs-5">James Wilson</div>
+                                        <div class="text-muted">VP of Operations, TechCorp</div>
+                                        <div class="small text-muted mt-1">
+                                            <i class="fa-brands fa-linkedin text-primary me-1"></i>Verified on LinkedIn
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-end d-none d-md-block">
+                                    <div class="fs-2 fw-bold text-gradient-primary">10X</div>
+                                    <div class="small text-muted fw-medium">Insights</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div
+                            class="testimonial-card bg-white rounded-4 p-4 p-md-5 shadow-sm border border-light-subtle position-relative overflow-hidden">
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="quote-box rounded-3 d-flex align-items-center justify-content-center">
+                                        <i class="fa-solid fa-quote-left text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-warning small d-flex gap-1">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="small text-muted fw-medium">5.0 Rating</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="verified-badge d-inline-flex align-items-center gap-2 px-3 py-1.5 rounded-pill">
+                                    <i class="fa-solid fa-circle-check text-primary small"></i>
+                                    <span class="small fw-semibold text-primary">Verified</span>
+                                </div>
+                            </div>
+
+                            <blockquote class="fs-5 text-secondary-dark lh-base mb-4">
+                                "Their cloud migration service was flawless. Zero downtime,
+                                improved performance, and significant cost savings. The team's
+                                expertise is unmatched."
+                            </blockquote>
+
+                            <hr class="my-4 opacity-10" />
+
+                            <div class="d-flex align-items-center justify-content-center justify-content-md-between">
+                                <div
+                                    class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+                                    <div class="position-relative">
+                                        <img src="images/avatar-4-CDQD_dyw.jpg" alt="Omar Wael"
+                                            class="avatar-img rounded-circle object-fit-cover" />
+                                        <span
+                                            class="avatar-check bg-gradient-primary text-white rounded-circle d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-check"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark fs-5">Omar Wael</div>
+                                        <div class="text-muted">IT Director, GlobalTech</div>
+                                        <div class="small text-muted mt-1">
+                                            <i class="fa-brands fa-linkedin text-primary me-1"></i>Verified on LinkedIn
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-end d-none d-md-block">
+                                    <div class="fs-2 fw-bold text-gradient-primary">0%</div>
+                                    <div class="small text-muted fw-medium">Downtime</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-indicators position-static mt-4 gap-2">
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true"></button>
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="4"></button>
+                </div>
+            </div>
+    </section>
+
+    <section id="faq" class="py-5">
+        <div class="container px-4 px-lg-5">
+            <div class=" text-center mb-5 pb-3">
+                <div
+                    class="badge-pill-soft d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mb-3">
+                    <i class="fa-solid fa-question-circle"></i>
+                    <span>FAQ</span>
+                </div>
+                <h2 class="display-5 fw-black mb-3">
+                    <span class="text-dark">Frequently Asked </span>
+                    <span class="text-gradient-primary">Questions</span>
+                </h2>
+
+                <p class="fs-5 text-muted mx-auto mb-4 max-w-2xl">
+                    Find answers to common questions about our services, process, and how we can help transform your
+                    business.
+                </p>
+            </div>
+
+            <div class="accordion-item rounded-4 border overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold fs-5 text-dark p-4 bg-white shadow-none"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        <span class="me-auto">What services does Clarity offer?</span>
+                        <span
+                            class="faq-icon-circle rounded-circle d-flex align-items-center justify-content-center ms-3">
+                            <i class="fa-solid fa-chevron-down text-primary small"></i>
+                        </span>
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body px-4 pb-4 pt-0 text-muted lh-base">
+                        We offer a comprehensive range of digital services including web
+                        development, mobile applications, cloud solutions, AI & machine
+                        learning, digital marketing, and UI/UX design. Our team
+                        specializes in creating custom solutions tailored to your
+                        specific business needs, from initial concept through to
+                        deployment and ongoing support.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item rounded-4 border overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold fs-5 text-dark p-4 bg-white shadow-none"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                        <span class="me-auto">How long does a typical project take?</span>
+                        <span
+                            class="faq-icon-circle rounded-circle d-flex align-items-center justify-content-center ms-3">
+                            <i class="fa-solid fa-chevron-down text-primary small"></i>
+                        </span>
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body px-4 pb-4 pt-0 text-muted lh-base">
+                        Project timelines vary based on complexity and scope. A simple
+                        website might take 4-6 weeks, while a complex web application or
+                        mobile app could take 3-6 months. We provide detailed project
+                        timelines during our initial consultation and keep you updated
+                        throughout the development process with regular milestones and
+                        deliverables.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item rounded-4 border overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold fs-5 text-dark p-4 bg-white shadow-none"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                        <span class="me-auto">What is your development process?</span>
+                        <span
+                            class="faq-icon-circle rounded-circle d-flex align-items-center justify-content-center ms-3">
+                            <i class="fa-solid fa-chevron-down text-primary small"></i>
+                        </span>
+                    </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body px-4 pb-4 pt-0 text-muted lh-base">
+                        <p class="mb-3">We follow an agile development methodology that includes:</p>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><strong>Discovery &
+                                    Planning:</strong>
+                                Understanding your requirements and goals</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><strong>Design:</strong> Creating
+                                wireframes and
+                                visual designs</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><strong>Development:</strong>
+                                Building your
+                                solution with regular updates</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><strong>Testing:</strong> Rigorous QA
+                                and user
+                                testing</li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><strong>Deployment:</strong> Launch
+                                and ongoing
+                                support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item rounded-4 border overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold fs-5 text-dark p-4 bg-white shadow-none"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                        <span class="me-auto">Do you provide ongoing support and maintenance?</span>
+                        <span
+                            class="faq-icon-circle rounded-circle d-flex align-items-center justify-content-center ms-3">
+                            <i class="fa-solid fa-chevron-down text-primary small"></i>
+                        </span>
+                    </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body px-4 pb-4 pt-0 text-muted lh-base">
+                        Yes! We offer comprehensive support and maintenance packages to
+                        ensure your solution continues to perform optimally. This
+                        includes bug fixes, security updates, performance optimization,
+                        feature enhancements, and technical support. We can customize a
+                        maintenance plan that fits your specific needs and budget.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item rounded-4 border overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold fs-5 text-dark p-4 bg-white shadow-none"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                        <span class="me-auto">What technologies do you work with?</span>
+                        <span
+                            class="faq-icon-circle rounded-circle d-flex align-items-center justify-content-center ms-3">
+                            <i class="fa-solid fa-chevron-down text-primary small"></i>
+                        </span>
+                    </button>
+                </h2>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body px-4 pb-4 pt-0 text-muted lh-base">
+                        We work with cutting-edge technologies across the full stack.
+                        For frontend, we use React, Vue.js, Angular, and Next.js. Our
+                        backend expertise includes Node.js, Python, Golang, and Java.
+                        We're proficient in cloud platforms like AWS, Azure, and Google
+                        Cloud, and work with both SQL and NoSQL databases. We always
+                        choose the best technology stack for your specific project
+                        requirements.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item rounded-4 border overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold fs-5 text-dark p-4 bg-white shadow-none"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                        <span class="me-auto">How do you ensure project security and data privacy?</span>
+                        <span
+                            class="faq-icon-circle rounded-circle d-flex align-items-center justify-content-center ms-3">
+                            <i class="fa-solid fa-chevron-down text-primary small"></i>
+                        </span>
+                    </button>
+                </h2>
+                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body px-4 pb-4 pt-0 text-muted lh-base">
+                        Security is our top priority. We implement industry-standard
+                        security practices including encryption, secure authentication,
+                        regular security audits, and compliance with data protection
+                        regulations (GDPR, HIPAA, etc.). All our developers sign NDAs,
+                        and we use secure development practices throughout the entire
+                        project lifecycle. We also provide security documentation and
+                        training for your team.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-white position-relative overflow-hidden">
+        <div class="contact-bg-overlay"></div>
+        <div class="blob-top-left"></div>
+        <div class="blob-bottom-right"></div>
+        <div class="container px-4 px-lg-5">
+            <div class=" text-center mb-5 pb-3">
+                <div
+                    class="badge-pill d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill small fw-medium mb-3">
+                    <i class="fa-solid fa-question-circle"></i>
+                    <span>Let's Start Your Journey</span>
+                </div>
+                <h2 class="display-5 fw-black mb-3">
+                    <span class="text-dark">Ready to </span>
+                    <span class="text-gradient-primary">Transform?</span>
+                </h2>
+
+                <p class="fs-5 text-muted mx-auto mb-4 max-w-2xl">
+                    Take the first step towards digital excellence. Our experts are ready to turn your vision into
+                    reality.
+                </p>
+            </div>
+
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-white rounded-3 shadow-lg border border-light-subtle overflow-hidden">
+                    <div class="row g-1">
+                        <div class="col-lg-8 p-3 p-lg-4">
+                            <div class="mb-4">
+                                <h3 class="h3 fw-bold text-dark mb-2">Get Your Free Consultation</h3>
+                                <p class="text-muted fs-5">
+                                    Fill out the form and we'll get back to you within 24 hours
+                                    with a personalized proposal.
+                                </p>
+                            </div>
+
+                            <form>
+                                <div class="row g-4 mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold small text-dark mb-2">First Name *</label>
+                                        <input type="text" class="form-control custom-input rounded-4 px-4 py-3 "
+                                            placeholder="John" required />
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold small text-dark mb-2">Last Name *</label>
+                                        <input type="text" class="form-control custom-input rounded-4 px-4 py-3 "
+                                            placeholder="Doe" required />
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold small text-dark mb-2">Email Address
+                                            *</label>
+                                        <input type="email" class="form-control custom-input rounded-4 px-4 py-3 "
+                                            placeholder="john.doe@example.com" required />
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold small text-dark mb-2">Company</label>
+                                        <input type="text" class="form-control custom-input rounded-4 px-4 py-3 "
+                                            placeholder="Your Company Name" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold small text-dark mb-2">Primary Interest</label>
+                                    <select class="form-select custom-input rounded-4 px-4 py-3">
+                                        <option selected>Choose your focus area</option>
+                                        <option>Web Development & Design</option>
+                                        <option>Mobile App Development</option>
+                                        <option>Cloud & Infrastructure</option>
+                                        <option>AI & Machine Learning</option>
+                                        <option>Digital Marketing & SEO</option>
+                                        <option>Complete Digital Transformation</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold small text-dark mb-2">Timeline</label>
+                                    <select class="form-select custom-input rounded-4 px-4 py-3">
+                                        <option selected>When do you want to start?</option>
+                                        <option>Immediately</option>
+                                        <option>Within 1 month</option>
+                                        <option>Within 3 months</option>
+                                        <option>Within 6 months</option>
+                                        <option>Just exploring options</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold small text-dark mb-2">Project Budget
+                                        Range</label>
+                                    <div class="row g-3">
+                                        <div class="col-md-4">
+                                            <input type="radio" class="btn-check" name="budget" id="budget1"
+                                                value="25k-50k" autocomplete="off" />
+                                            <label class="btn budget-card w-100 p-3 rounded-3 text-center"
+                                                for="budget1">
+                                                <div class="fw-semibold">$25K - $50K</div>
+                                                <div class="small text-muted">Growth</div>
+                                            </label>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <input type="radio" class="btn-check" name="budget" id="budget2"
+                                                value="50k-100k" autocomplete="off" />
+                                            <label class="btn budget-card w-100 p-3 rounded-3 text-center"
+                                                for="budget2">
+                                                <div class="fw-semibold">$50K - $100K</div>
+                                                <div class="small text-muted">Scale</div>
+                                            </label>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <input type="radio" class="btn-check" name="budget" id="budget3"
+                                                value="100k+" autocomplete="off" />
+                                            <label class="btn budget-card w-100 p-3 rounded-3 text-center"
+                                                for="budget3">
+                                                <div class="fw-semibold">$100K+</div>
+                                                <div class="small text-muted">Enterprise</div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold small text-dark mb-2">Tell us about your
+                                        project</label>
+                                    <textarea rows="4" class="form-control custom-input rounded-4 px-4 py-3"
+                                        placeholder="Describe your project goals, challenges, and what success looks like for you..."></textarea>
+                                </div>
+
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input custom-checkbox" type="checkbox" id="privacyCheck"
+                                        required />
+                                    <label class="form-check-label small text-muted" for="privacyCheck">
+                                        I agree to receive communications and accept the
+                                        <a href="#" class="text-primary fw-medium text-decoration-none">Privacy
+                                            Policy</a>
+                                    </label>
+                                </div>
+
+                                <button type="submit"
+                                    class="btn btn-gradient-tri w-100 text-white fw-bold fs-5 py-3 rounded-4 hover-lift">
+                                    Get My Free Consultation
+                                    <i class="fa-solid fa-arrow-right ms-2"></i>
+                                </button>
+                            </form>
+                        </div>
+
+                        <div
+                            class="col-lg-4 bg-gradient-primary text-white p-4 p-lg-5 position-relative overflow-hidden">
+                            <div class="sidebar-dark-overlay"></div>
+                            <div class="position-relative z-1">
+                                <h4 class="h4 fw-bold mb-5">Why Choose Clarity?</h4>
+
+                                <div class="d-flex flex-column gap-4 mb-5">
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div
+                                            class="sidebar-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                            <i class="fa-solid fa-clock"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-semibold mb-1">24-Hour Response</h6>
+                                            <p class="small text-white-50 mb-0">
+                                                Quick turnaround on all inquiries with detailed project analysis
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div
+                                            class="sidebar-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                            <i class="fa-solid fa-shield-alt"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-semibold mb-1">100% Satisfaction</h6>
+                                            <p class="small text-white-50 mb-0">
+                                                Money-back guarantee if you're not completely satisfied
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div
+                                            class="sidebar-icon rounded-3 d-flex align-items-center justify-content-center flex-shrink-0">
+                                            <i class="fa-solid fa-users"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-semibold mb-1">Expert Team</h6>
+                                            <p class="small text-white-50 mb-0">
+                                                150+ certified professionals with 8+ years experience
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <hr class="border-white border-opacity-25 my-4" />
+
+                                <h6 class="fw-semibold mb-3">Direct Contact</h6>
+                                <div class="d-flex flex-column gap-3 small">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+1 (555) 123-4567</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>hello@clarity.com</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <i class="fa-solid fa-map-marker-alt"></i>
+                                        <span>San Francisco, CA</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-white border-top">
+        <div class="container px-4 px-lg-5">
+            <div class="py-5">
+                <div class="row align-items-center gy-4">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <div
+                                class="brand-icon rounded-3 bg-gradient-primary text-white d-flex align-items-center justify-content-center">
+                                <i class="fa-solid fa-cube"></i>
+                            </div>
+                            <span class="fs-5 fw-bold text-dark">Clarity</span>
+                        </div>
+                        <p class="text-muted small mb-0 max-w-md">
+                            Transforming businesses through innovative digital solutions and
+                            cutting-edge technology.
+                        </p>
+                    </div>
+
+                    <div class="col-md-6 d-flex justify-content-md-end gap-2">
+                        <a href="#"
+                            class="social-btn rounded-3 d-flex align-items-center justify-content-center text-decoration-none">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="#"
+                            class="social-btn rounded-3 d-flex align-items-center justify-content-center text-decoration-none">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="social-btn rounded-3 d-flex align-items-center justify-content-center text-decoration-none">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="#"
+                            class="social-btn rounded-3 d-flex align-items-center justify-content-center text-decoration-none">
+                            <i class="fa-brands fa-dribbble"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-top py-4 text-center">
+                <p class="text-muted small mb-1">© 2025 Clarity. All rights reserved.</p>
+                <div class="text-muted small">
+                    Made with <i class="fa-solid fa-heart text-primary mx-1"></i> for amazing experiences
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.js"></script>
+
+</body>
+
+</html>
